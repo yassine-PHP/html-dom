@@ -1,0 +1,9 @@
+# Ignore database files
+mysql/
+# Ignore sensitive keys
+.env
+# Ignore large dependencies
+html/vendor/
+# Ignore macOS system files
+.DS_Store
+
